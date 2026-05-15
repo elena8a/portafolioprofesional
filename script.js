@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
 
     // ==========================================
-    // 1. SALUDO DINÁMICO (Sensible a la hora local)
+    // 1. SALUDO DINÁMICO (saludo segun la hora)
     // ==========================================
     const greetingElement = document.getElementById('dynamic-greeting');
     if (greetingElement) {
@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ==========================================
-    // 2. EFECTO SPOTLIGHT (Rastreo del Ratón sobre las Cajas)
+    // 2. EFECTO SPOTLIGHT (seguimiento del raton)
     // ==========================================
     document.getElementById("bento-container").onmousemove = e => {
         for(const box of document.getElementsByClassName("bento-box")) {
@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ==========================================
-    // 4. EFECTO REVEAL EN CASCADA (Subtítulo)
+    // 4. EFECTO REVEAL EN CASCADA 
     // ==========================================
     const subtitle = document.getElementById('reveal-subtitle');
     if (subtitle) {
