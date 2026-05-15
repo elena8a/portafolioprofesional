@@ -42,7 +42,7 @@ h2 { font-size: 1.6rem; margin-bottom: 20px; color: var(--primary-color); }
     padding: 0 20px;
 }
 
-/* CAJAS Y EFECTO SPOTLIGHT (PREMIUM UX) */
+/* CAJAS Y EFECTO SPOTLIGHT */
 .bento-box {
     background: var(--box-bg);
     border: 1px solid var(--glass-border);
