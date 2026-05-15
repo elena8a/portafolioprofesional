@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edna Ochoa | Portafolio Profesional</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="floating-nav glass-panel">
+        <nav id="nav-menu">
+            <ul class="nav-links">
+                <li><a href="#hero"><i class="fa-solid fa-user"></i><span>Perfil</span></a></li>
+                <li><a href="#habilidades"><i class="fa-solid fa-microchip"></i><span>Skills</span></a></li>
+                <li><a href="#experiencia"><i class="fa-solid fa-briefcase"></i><span>Experiencia</span></a></li>
+                <li><a href="#contacto"><i class="fa-solid fa-envelope"></i><span>Contacto</span></a></li>
+                <li><button id="theme-toggle" aria-label="Cambiar Tema"><i class="fa-solid fa-moon"></i></button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="bento-container" class="bento-grid">
+        
+        <section id="hero" class="bento-box hero-box reveal-on-scroll">
+            <div class="bento-content">
+                <div class="status-badge"><span class="dot"></span> Octavo Semestre UACJ</div>
+                <p class="greeting-text"><span id="dynamic-greeting">Hola</span>,</p>
+                <h1 id="user-name">Soy Edna Elena Ochoa Carrillo</h1>
+                <p class="hero-subtitle">
+                    <span id="reveal-subtitle" class="reveal-text" data-value="Futura Ingeniera en Sistemas Electrónicos | Enfoque en Automatización"></span>
+                </p>
+                <p style="margin-bottom: 20px; font-size: 0.95rem; opacity: 0.85; line-height: 1.6;">
+                    Profesional organizada y paciente, destacada por una rápida adaptación y aprendizaje constante. Experiencia académica sólida en el manejo de microcontroladores, entornos LabVIEW y ejecución de pruebas.
+                </p>
+                <div class="info-chips">
+                    <span><i class="fa-solid fa-location-dot"></i> Ciudad Juárez, Chihuahua</span>
+                    <span><i class="fa-solid fa-language"></i> Inglés (Nivel B2)</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="bento-box profile-box reveal-on-scroll delay-1">
+            <div class="bento-content">
+                <img src="capibara.jfif" alt="Perfil Profesional de Edna" class="profile-img">
+            </div>
+        </section>
+
+        <section id="educacion" class="bento-box edu-box reveal-on-scroll delay-2">
+            <div class="bento-content">
+                <h2>Formación Académica</h2>
+                <ol class="custom-list">
+                    <li><strong>UACJ</strong><br>Sistemas Electrónicos Inteligentes (2022 - Presente)</li>
+                    <li><strong>Estudios Técnicos</strong><br>Especialidad en Programación</li>
+                    <li><strong>Certificación</strong><br>Fundamentos de Microcontroladores</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="habilidades" class="bento-box skills-box reveal-on-scroll delay-3">
+            <div class="bento-content">
+                <h2>Habilidades y Software</h2>
+                <dl class="skills-list-horizontal">
+                    <div class="skill-item">
+                        <dt><i class="fa-solid fa-laptop-code"></i> Tecnologías</dt>
+                        <dd>LabVIEW, Python, HTML/CSS, Arduino IDE, Vivado</dd>
+                    </div>
+                    <div class="skill-item">
+                        <dt><i class="fa-solid fa-microchip"></i> Técnicas</dt>
+                        <dd>Análisis de datos, programación estructurada y fundamentos de electrónica</dd>
+                    </div>
+                    <div class="skill-item">
+                        <dt><i class="fa-solid fa-users"></i> Blandas</dt>
+                        <dd>Resolución de conflictos y colaboración en equipo</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <section id="experiencia" class="bento-box projects-box reveal-on-scroll delay-4">
+            <div class="bento-content">
+                <h2>Historial Laboral</h2>
+                <div class="mini-galeria">
+                    <article class="project-mini">
+                        <div class="icon"><i class="fa-solid fa-store"></i></div>
+                        <div class="proj-text">
+                            <h3>Supervisora de Tienda</h3>
+                            <p><strong>Abarrotes "La Fe"</strong> (Jul 2024 - Actualidad). Control de inventarios, caja y servicio al cliente.</p>
+                        </div>
+                    </article>
+                    <article class="project-mini">
+                        <div class="icon"><i class="fa-solid fa-industry"></i></div>
+                        <div class="proj-text">
+                            <h3>Operadora de Producción</h3>
+                            <p><strong>Foxconn</strong> (Verano 2023). Procesos de manufactura, ensamble y prensado de circuitos.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="bento-box social-box reveal-on-scroll delay-5">
+            <div class="bento-content social-wrap">
+                <a href="tel:6564717395" class="social-btn" aria-label="Llamar al teléfono"><i class="fa-solid fa-phone"></i></a>
+                <a href="mailto:ednaelenaochoa@gmail.com" class="social-btn" aria-label="Enviar correo"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </section>
+
+        <footer id="contacto" class="bento-box contact-box reveal-on-scroll delay-6">
+            <div class="bento-content contact-flex">
+                <div class="contact-text">
+                    <h2>Contacto Directo</h2>
+                    <div class="copy-email-widget">
+                        <span id="mi-email">ednaelenaochoa@gmail.com</span>
+                        <button type="button" id="btn-copy" aria-label="Copiar correo"><i class="fa-regular fa-copy"></i></button>
+                    </div>
+                    <p style="margin-top: 15px; font-size: 0.95rem; opacity: 0.8; line-height: 1.6;">
+                        <i class="fa-solid fa-mobile-screen"></i> 656-471-73-95<br>
+                        <i class="fa-solid fa-map-pin"></i> Codorniz #3647, Col. Granjas de Chapultepec
+                    </p>
+                </div>
+                
+                <form id="contact-form" class="bento-form">
+                    <div id="form-mensajes"></div>
+                    <div class="input-row">
+                        <input type="text" id="nombre" placeholder="Nombre completo">
+                        <input type="email" id="email" placeholder="Correo electrónico">
+                    </div>
+                    <textarea id="mensaje" rows="3" placeholder="Mensaje o propuesta"></textarea>
+                    <button type="submit">Enviar Mensaje <i class="fa-solid fa-arrow-right"></i></button>
+                </form>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
