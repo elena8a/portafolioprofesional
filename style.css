@@ -30,7 +30,7 @@ h2 { font-size: 1.6rem; margin-bottom: 20px; color: var(--primary-color); }
 ::-webkit-scrollbar-thumb { background: var(--primary-color); border-radius: 10px; }
 
 /* =========================================
-   SISTEMA BENTO GRID (NUEVA DISTRIBUCIÓN)
+   SISTEMA BENTO GRID
    ========================================= */
 .bento-grid {
     display: grid;
@@ -55,7 +55,7 @@ h2 { font-size: 1.6rem; margin-bottom: 20px; color: var(--primary-color); }
 .bento-content {
     padding: 35px;
     position: relative;
-    z-index: 2; /* Sobre el brillo */
+    z-index: 2; 
     height: 100%;
     display: flex;
     flex-direction: column;
@@ -81,7 +81,7 @@ h2 { font-size: 1.6rem; margin-bottom: 20px; color: var(--primary-color); }
     opacity: 1;
 }
 
-/* POSICIONAMIENTO ESPECÍFICO */
+/* POSICIONAMIENTO */
 .hero-box { grid-column: 1 / 3; grid-row: 1 / 2; }
 .profile-box { grid-column: 3 / 4; grid-row: 1 / 2; padding: 0; }
 .edu-box { grid-column: 1 / 2; grid-row: 2 / 3; }
